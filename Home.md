@@ -1,4 +1,4 @@
 Welcome to the dashboard wiki!
 
+![Home (2)](https://github.com/npdesai/dashboard/assets/17276920/fe4d6a38-b334-4bbb-8c6b-0d31c25e6a0c)
 
-![Home](https://github.com/npdesai/dashboard/assets/17276920/2068f6c8-9a00-40ec-88d9-32c8ee4351f4)
